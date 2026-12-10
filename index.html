@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<title>ملفاتي — أذكاري 7.0.1</title>
+<meta name="description" content="صفحة ملفاتي: تحميل تطبيق أذكاري 7.0.1 مباشرة، وأرقام عن التطبيق وخطوات التثبيت." />
+<meta property="og:title" content="ملفاتي — أذكاري 7.0.1" />
+<meta property="og:description" content="تحميل مباشر لتطبيق أذكاري 7.0.1، وأرقام عن التطبيق وخطوات التثبيت." />
+<style>
+:root{
+  --ink:#251f21; --ink2:#585254; --hair:#eae9ea; --page:#ffffff; --sand:#f4efec;
+  --teal:#73a89a; --deep:#2f5d51; --tint:#e6f1ed;
+  --shadow:0 14px 34px rgba(37,31,33,.08);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--sand)}
+body{
+  font-family:"Cairo Arabic","Noto Sans Arabic",-apple-system,"Segoe UI",Tahoma,sans-serif;
+  color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;
+}
+@font-face{font-family:"Cairo Arabic";src:url("https://fonts.gstatic.com/s/cairo/v31/SLXVc1nY6HkvangtZmpQdkhzfH5lkSscQyyS4J0.woff2") format("woff2");font-weight:200 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:"Cairo Arabic";src:url("https://fonts.gstatic.com/s/cairo/v31/SLXVc1nY6HkvangtZmpQdkhzfH5lkSscRiyS.woff2") format("woff2");font-weight:200 900;font-display:swap}
+img{max-width:100%}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:28px 20px 40px}
+.card{background:var(--page);border-radius:24px;padding:24px}
+@media(min-width:900px){.card{padding:36px}}
+h1,h2,h3{line-height:1.2;margin:0}
+h2{font-size:21px;margin-bottom:14px}
+.muted{color:var(--ink2)}
+.sec{margin-top:34px}
+.head h1{font-size:34px}
+.head p{margin:6px 0 0;color:var(--ink2);font-size:14px}
+/* hero */
+.hero{position:relative;overflow:hidden;border-radius:26px;border:1px solid var(--hair);
+  background:radial-gradient(120% 130% at 88% 0%,var(--tint) 0%,#f6f3f1 44%,#fff 100%);
+  display:grid;grid-template-columns:1fr;gap:10px;padding:24px 20px 10px;margin-top:22px}
+.hero-glow{position:absolute;inset:-40%;background:conic-gradient(from 0deg,rgba(115,168,154,.4),rgba(115,168,154,0) 32%,rgba(115,168,154,.28) 58%,rgba(115,168,154,0) 82%,rgba(115,168,154,.4));
+  filter:blur(48px);animation:spin 24s linear infinite;z-index:0}
+.hero-text{position:relative;z-index:2}
+.eyebrow{display:inline-block;font-size:12px;letter-spacing:.08em;color:var(--deep);background:rgba(255,255,255,.72);
+  border:1px solid rgba(115,168,154,.45);border-radius:999px;padding:4px 12px}
+.hero h2{font-size:40px;margin:12px 0 8px}
+.hero p{margin:0 0 18px;font-size:15px;color:var(--ink2);max-width:42ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:12px;
+  background:var(--ink);color:#fff;text-decoration:none;font-size:15px;font-weight:700;border:0;cursor:pointer;
+  transition:transform .25s ease,box-shadow .25s ease,background .25s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(37,31,33,.22)}
+.btn.ghost{background:rgba(255,255,255,.7);color:var(--ink);border:1px solid var(--hair);font-weight:400}
+.btn.small{min-height:40px;padding:0 16px;font-size:14px}
+.stage{position:relative;z-index:1;height:250px;display:grid;place-items:center;perspective:950px}
+.tilt{transform:rotateY(var(--ry,0deg)) rotateX(var(--rx,0deg));transform-style:preserve-3d;transition:transform .4s ease;display:grid;place-items:center}
+.stack{position:relative;width:158px;height:200px;transform-style:preserve-3d;transform:rotateX(56deg) rotateY(-11deg) rotateZ(-26deg);animation:float 9s ease-in-out infinite}
+.sheet{position:absolute;inset:0;border-radius:22px;background:#fff;border:1px solid rgba(115,168,154,.42);
+  box-shadow:0 22px 44px rgba(37,31,33,.14),inset 0 0 0 1px rgba(255,255,255,.7)}
+.sheet.s3{transform:translateZ(2px);opacity:.72}
+.sheet.s2{transform:translateZ(30px);opacity:.9}
+.sheet.s1{transform:translateZ(62px);overflow:hidden}
+.sheet.s1::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(115deg,transparent 34%,rgba(255,255,255,.95) 50%,transparent 66%);
+  background-size:260% 260%;animation:shine 5.2s ease-in-out infinite}
+.face{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px}
+.badge{font-size:10px;letter-spacing:.16em;color:var(--deep);background:var(--tint);border-radius:999px;padding:3px 9px}
+.face b{font-size:22px}
+.face i{font-size:12px;color:var(--ink2);font-style:normal}
+.orb{position:absolute;border-radius:50%;background:radial-gradient(circle at 32% 30%,#fff,#a8ccc1 62%,#6f9e92 100%);box-shadow:0 10px 24px rgba(47,93,81,.28);opacity:.85}
+.orb.o1{width:20px;height:20px;top:26px;right:12%;animation:drift 9s ease-in-out infinite}
+.orb.o2{width:13px;height:13px;bottom:46px;left:14%;animation:drift 11s ease-in-out infinite reverse}
+.orb.o3{width:8px;height:8px;top:74px;left:22%;animation:drift 7s ease-in-out infinite 1.2s}
+.floor{position:absolute;bottom:26px;width:200px;height:24px;border-radius:50%;
+  background:radial-gradient(closest-side,rgba(37,31,33,.2),rgba(37,31,33,0));filter:blur(7px);animation:pulse 9s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{0%,100%{transform:rotateX(56deg) rotateY(-11deg) rotateZ(-26deg)}50%{transform:rotateX(47deg) rotateY(11deg) rotateZ(-34deg) translateZ(20px)}}
+@keyframes shine{0%{background-position:130% 0}55%,100%{background-position:-60% 0}}
+@keyframes drift{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(6px,-14px,24px)}}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:.75}50%{transform:scale(1.18);opacity:.45}}
+</style>
+
+<style>
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:24px}
+.stat{position:relative;padding:16px 14px 14px;border-radius:18px;border:1px solid var(--hair);
+  background:linear-gradient(160deg,#fff,#faf8f7);box-shadow:0 12px 26px rgba(37,31,33,.07);
+  transition:transform .35s ease,box-shadow .35s ease}
+.stat:hover{transform:translateY(-4px) rotateX(4deg);box-shadow:0 20px 38px rgba(37,31,33,.12)}
+.stat::after{content:"";position:absolute;left:14px;right:14px;top:0;height:3px;border-radius:0 0 3px 3px;
+  background:linear-gradient(90deg,rgba(115,168,154,.9),rgba(115,168,154,.15))}
+.stat .num{display:flex;align-items:baseline;gap:6px}
+.stat .num b{font-size:26px}
+.stat .num span{font-size:12px;color:var(--deep)}
+.stat .lbl{font-size:12px;color:var(--ink2)}
+/* infographic */
+.info{display:grid;grid-template-columns:1fr;gap:20px;align-items:center}
+.donut{width:190px;height:190px;border-radius:50%;margin:0 auto;
+  background:conic-gradient(from -90deg,var(--teal) 0 71%,var(--deep) 71% 92%,#cfe3dd 92% 100%);
+  display:grid;place-items:center;box-shadow:0 18px 40px rgba(47,93,81,.18)}
+.donut div{width:118px;height:118px;border-radius:50%;background:#fff;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;box-shadow:inset 0 0 0 1px var(--hair)}
+.donut b{font-size:30px}
+.donut span{font-size:11px;color:var(--ink2)}
+.legend{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.legend li{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;
+  padding:10px 12px;border-radius:14px;background:#fbfaf9;border:1px solid var(--hair);font-size:13px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--teal)}
+.legend .t2 .dot{background:var(--deep)}
+.legend .t3 .dot{background:#cfe3dd}
+.legend .val{font-weight:700;white-space:nowrap}
+.bars{display:grid;gap:10px;margin-top:16px}
+.barrow{display:grid;grid-template-columns:70px 1fr auto;gap:10px;align-items:center;font-size:12px;color:var(--ink2)}
+.track{height:12px;border-radius:999px;background:#f1efee;overflow:hidden}
+.track i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--deep),var(--teal))}
+.cap{font-size:12px;color:var(--ink2);margin-top:10px}
+/* file card */
+.filecard{padding:18px;border-radius:22px;border:1px solid var(--hair);background:linear-gradient(180deg,#fff,#fbfaf9);
+  box-shadow:var(--shadow);transition:transform .35s ease,box-shadow .35s ease}
+.filecard:hover{transform:translateY(-3px) rotateX(2deg);box-shadow:0 22px 44px rgba(37,31,33,.12)}
+.filetop{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center}
+.icon{width:58px;height:58px;border-radius:17px;display:grid;place-items:center;
+  background:linear-gradient(145deg,#eaf3f0,#d3e6e0);box-shadow:inset 0 0 0 1px rgba(115,168,154,.45)}
+.icon span{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--deep)}
+.fname{font-size:18px;font-weight:700}
+.fmeta{font-size:13px;color:var(--ink2)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.note{font-size:12px;color:var(--ink2);margin:12px 0 0}
+/* timeline */
+.tl{list-style:none;margin:0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;right:5px;top:10px;bottom:10px;width:2px;
+  background:linear-gradient(180deg,rgba(115,168,154,.7),rgba(115,168,154,.1))}
+.tl li{position:relative;padding:0 26px 18px 0}
+.tl .tdot{position:absolute;right:0;top:12px;width:12px;height:12px;border-radius:50%;background:#fff;
+  border:2px solid var(--teal);box-shadow:0 0 0 4px rgba(115,168,154,.14)}
+.tl .tbody{display:flex;flex-direction:column;gap:3px;padding:12px 14px;border-radius:16px;background:#fbfaf9;border:1px solid var(--hair)}
+.tl .thead{display:flex;align-items:baseline;gap:8px}
+.tl .tag{font-size:15px;font-weight:700;color:var(--deep)}
+.tl .date{font-size:12px;color:var(--ink2)}
+.tl .tt{font-size:14px;font-weight:700}
+.tl .tx{font-size:13px;color:var(--ink2)}
+/* steps + faq */
+.steps{margin:0;padding:0 20px 0 0;color:var(--ink)}
+.steps li{margin-bottom:12px;font-size:14px}
+.callout{margin-top:14px;padding:14px 16px;border-radius:14px;background:#f7f4f2;border:1px solid var(--hair);font-size:13px;color:var(--ink2)}
+.callout b{display:block;color:var(--ink);margin-bottom:4px}
+.faq{display:grid;gap:10px}
+.faq details{border:1px solid var(--hair);border-radius:16px;background:#fff;padding:0 14px}
+.faq summary{cursor:pointer;list-style:none;min-height:48px;display:flex;align-items:center;font-size:14px;font-weight:700}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";margin-right:auto;font-size:18px;color:var(--deep);transition:transform .25s ease}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{margin:0 0 14px;font-size:13px;color:var(--ink2)}
+footer{margin-top:30px;font-size:12px;color:var(--ink2);text-align:center}
+@media(min-width:640px){.stats{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:900px){
+  .hero{grid-template-columns:1.05fr .95fr;padding:36px 36px 24px;gap:18px}
+  .hero h2{font-size:52px}
+  .stage{height:360px}
+  .stack{width:220px;height:275px}
+  .face b{font-size:28px}
+  .info{grid-template-columns:240px 1fr;gap:32px}
+  .donut{width:220px;height:220px}.donut div{width:138px;height:138px}
+}
+@media(max-width:600px){.hero h2{font-size:32px}.stage{height:220px}.barrow{grid-template-columns:62px 1fr auto}}
+@media(prefers-reduced-motion:reduce){.hero-glow,.stack,.sheet.s1::after,.orb,.floor{animation:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="card">
+<header class="head">
+  <h1>ملفاتي</h1>
+  <p>تحميل مباشر، من غير تسجيل. صفحة ملفاتك على الويب.</p>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="hero-text">
+    <span class="eyebrow">متاح للتحميل</span>
+    <h2>أذكاري 7.0.1</h2>
+    <p>تطبيق الأذكار والسبحة ومواقيت الصلاة والأذان. نزّله من هنا في خطوتين، وبيتثبت جنب نسختك القديمة.</p>
+    <div class="cta">
+      <a class="btn" href="Adhkari-7.0.1.apk" download>تحميل أذكاري 7.0.1</a>
+      <a class="btn ghost" href="#files">شوف الملفات</a>
+    </div>
+  </div>
+  <div class="stage" aria-hidden="true">
+    <div class="tilt" id="tilt">
+      <div class="stack">
+        <div class="sheet s3"></div>
+        <div class="sheet s2"></div>
+        <div class="sheet s1"><div class="face"><span class="badge">APK</span><b>أذكاري</b><i>7.0.1</i></div></div>
+      </div>
+    </div>
+    <span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span><span class="floor"></span>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="stat"><div class="num"><b>6.4</b><span>ميجا</span></div><div class="lbl">حجم الملف</div></div>
+  <div class="stat"><div class="num"><b>839</b><span>ملف</span></div><div class="lbl">جوه الحزمة</div></div>
+  <div class="stat"><div class="num"><b>8</b><span>أندرويد</span></div><div class="lbl">وأحدث</div></div>
+  <div class="stat"><div class="num"><b>7.0.1</b><span>إصدار</span></div><div class="lbl">آخر تحديث</div></div>
+</div>
+
+<section class="sec">
+  <h2>جوه التطبيق</h2>
+  <div class="info">
+    <div class="donut"><div><b>11.8</b><span>ميجا قبل الضغط</span></div></div>
+    <ul class="legend">
+      <li><span class="dot"></span><span>كود التطبيق (classes.dex)</span><span class="val">71% · 8.0 ميجا</span></li>
+      <li class="t2"><span class="dot"></span><span>صور وأصوات (منها صوت الأذان 1.9 ميجا)</span><span class="val">21% · 2.3 ميجا</span></li>
+      <li class="t3"><span class="dot"></span><span>موارد الواجهة (resources.arsc)</span><span class="val">8% · 0.9 ميجا</span></li>
+    </ul>
+  </div>
+  <div class="bars" aria-hidden="true">
+    <div class="barrow"><span>قبل الضغط</span><span class="track"><i style="width:100%"></i></span><span class="val">11.8 ميجا</span></div>
+    <div class="barrow"><span>بعد الضغط</span><span class="track"><i style="width:54%"></i></span><span class="val">6.3 ميجا</span></div>
+  </div>
+  <p class="cap">أرقام من ملف 7.0.1 نفسه: 839 ملف جواه، 165 صورة، وصوت الأذان 1.9 ميجا، ومفيش أي مكتبات أصلية.</p>
+</section>
+
+<section class="sec" id="files">
+  <h2>الملفات المتاحة</h2>
+  <div class="filecard">
+    <div class="filetop">
+      <div class="icon"><span>APK</span></div>
+      <div>
+        <div class="fname">أذكاري 7.0.1</div>
+        <div class="fmeta">أندرويد · 6.4 ميجا · تحميل مباشر</div>
+      </div>
+    </div>
+    <div class="actions">
+      <a class="btn small" href="Adhkari-7.0.1.apk" download>تحميل</a>
+      <button class="btn small ghost" id="copyBtn" type="button">انسخ اللينك</button>
+    </div>
+    <p class="note">بصمة الملف: <span dir="ltr">8ff103f8…c73016</span></p>
+  </div>
+</section>
+
+<section class="sec">
+  <h2>النسخ</h2>
+  <ol class="tl">
+    <li><span class="tdot"></span><div class="tbody"><div class="thead"><span class="tag">6.9</span><span class="date">28 نوفمبر</span></div><div class="tt">النسخة القديمة</div><div class="tx">اللي على موبايلك. اسمها الحزمي مختلف، وبتفضل زي ما هي.</div></div></li>
+    <li><span class="tdot"></span><div class="tbody"><div class="thead"><span class="tag">7.0</span><span class="date">10 ديسمبر</span></div><div class="tt">بناء جديد</div><div class="tx">اتعمل من الصفر. مفيش استيراد لبيانات 6.9، فالملفين بيتثبتوا جنب بعض.</div></div></li>
+    <li><span class="tdot"></span><div class="tbody"><div class="thead"><span class="tag">7.0.1</span><span class="date">10 ديسمبر</span></div><div class="tt">إصلاح الأذان</div><div class="tx">لو النظام رفض تشغيل خدمة الأذان في الخلفية، بتتوقف بهدوء وترجع لإشعار الصلاة.</div></div></li>
+  </ol>
+</section>
+
+<section class="sec">
+  <h2>التثبيت</h2>
+  <ol class="steps">
+    <li>اضغط تحميل واستنى الملف ينزل على الموبايل.</li>
+    <li>افتح الملف من الإشعار، ولو ظهر تحذير اختار السماح من هذا المصدر.</li>
+    <li>اضغط تثبيت، وبعدها افتح التطبيق.</li>
+  </ol>
+  <div class="callout"><b>قبل التثبيت</b>الملف بيتثبت جنب أي نسخة قديمة. لو ظهرت رسالة إن التطبيق مش متثبت، امسح النسخة القديمة الأول.</div>
+</section>
+
+<section class="sec">
+  <h2>أسئلة شائعة</h2>
+  <div class="faq">
+    <details><summary>هل بيتثبت جنب النسخة القديمة؟</summary><p>أيوه. أسماء الحزم مختلفة، فالتطبيقين بيتثبتوا جنب بعض على نفس الموبايل، ومش لازم تمسح القديم.</p></details>
+    <details><summary>بياناتي القديمة هتنتقل؟</summary><p>لأ. الإصدار الجديد بناء من الصفر، ومفيش فيه استيراد من النسخة القديمة. لو عندك حاجة مهمة فيها، سيبها متثبتة.</p></details>
+    <details><summary>الأذان مش بيشتغل؟</summary><p>اتأكد إن إشعارات التطبيق مسموحة وإن التطبيق مش متقيّد في توفير البطارية. ده اللي بيوقف الأذان في الخلفية على أندرويد.</p></details>
+  </div>
+</section>
+
+<footer>الملفات محدّثة 10 ديسمبر 2026 · التحميل مباشر من الموقع</footer>
+</div>
+</div>
+<script>
+(function(){
+  var tilt=document.getElementById('tilt');
+  if(tilt){var hero=document.querySelector('.hero');
+    hero.addEventListener('mousemove',function(e){
+      var r=hero.getBoundingClientRect();
+      var x=((e.clientX-r.left)/r.width-.5)*12, y=((e.clientY-r.top)/r.height-.5)*-12;
+      tilt.style.setProperty('--ry',x+'deg');tilt.style.setProperty('--rx',y+'deg');});
+    hero.addEventListener('mouseleave',function(){tilt.style.setProperty('--ry','0deg');tilt.style.setProperty('--rx','0deg');});}
+  var b=document.getElementById('copyBtn');
+  if(b){b.addEventListener('click',function(){
+    var url=location.href.split('?')[0].split('#')[0];
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(function(){b.textContent='اتنسخ';setTimeout(function(){b.textContent='انسخ اللينك';},1800);},function(){b.textContent='مش قادر أنسخ';});}
+    else{b.textContent='مش قادر أنسخ';}});}
+})();
+</script>
+</body>
+</html>
