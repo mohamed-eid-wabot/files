@@ -3,286 +3,341 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light" />
+<meta name="color-scheme" content="light dark" />
 <title>ملفاتي — أذكاري 7.0.1</title>
-<meta name="description" content="صفحة ملفاتي: تحميل تطبيق أذكاري 7.0.1 مباشرة، وأرقام عن التطبيق وخطوات التثبيت." />
+<meta name="description" content="ملفاتي: أرشيف تطبيقاتي وملفاتي بتحميل مباشر من غير تسجيل. أذكاري 7.0.1 لأندرويد، مع أرقام الملف وخطوات التثبيت." />
 <meta property="og:title" content="ملفاتي — أذكاري 7.0.1" />
 <meta property="og:description" content="تحميل مباشر لتطبيق أذكاري 7.0.1، وأرقام عن التطبيق وخطوات التثبيت." />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="ar_EG" />
+<link rel="canonical" href="https://mohamed-eid-wabot.github.io/files/" />
+<meta name="theme-color" content="#fbf9f4" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#141210" media="(prefers-color-scheme: dark)" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <style>
-:root{
-  --ink:#251f21; --ink2:#585254; --hair:#eae9ea; --page:#ffffff; --sand:#f4efec;
-  --teal:#73a89a; --deep:#2f5d51; --tint:#e6f1ed;
-  --shadow:0 14px 34px rgba(37,31,33,.08);
-}
-*{box-sizing:border-box}
-html,body{margin:0;padding:0;background:var(--sand)}
-body{
-  font-family:"Cairo Arabic","Noto Sans Arabic",-apple-system,"Segoe UI",Tahoma,sans-serif;
-  color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;
-}
 @font-face{font-family:"Cairo Arabic";src:url("https://fonts.gstatic.com/s/cairo/v31/SLXVc1nY6HkvangtZmpQdkhzfH5lkSscQyyS4J0.woff2") format("woff2");font-weight:200 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
 @font-face{font-family:"Cairo Arabic";src:url("https://fonts.gstatic.com/s/cairo/v31/SLXVc1nY6HkvangtZmpQdkhzfH5lkSscRiyS.woff2") format("woff2");font-weight:200 900;font-display:swap}
+
+:root{
+  --paper:#fbf9f4; --card:#ffffff; --ink:#15120f; --ink2:#5f584f; --ink3:#8b8177;
+  --rule:#ded7c9; --rule2:#efe9dd; --brick:#a63428; --brick-soft:#f4e6e2;
+  --serif:"Cairo Arabic","SF Arabic","Geeza Pro","Noto Naskh Arabic","Segoe UI",Tahoma,sans-serif;
+  --sans:"Cairo Arabic","SF Arabic","Geeza Pro","Noto Naskh Arabic","Segoe UI",Tahoma,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --paper:#141210; --card:#1b1815; --ink:#f3eee5; --ink2:#b3a99b; --ink3:#8d8478;
+    --rule:#37312a; --rule2:#26221d; --brick:#e0705f; --brick-soft:#2a1c19;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--sans);line-height:1.7;-webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
 img{max-width:100%}
 a{color:inherit}
-.wrap{max-width:1040px;margin:0 auto;padding:28px 20px 40px}
-.card{background:var(--page);border-radius:24px;padding:24px}
-@media(min-width:900px){.card{padding:36px}}
-h1,h2,h3{line-height:1.2;margin:0}
-h2{font-size:21px;margin-bottom:14px}
-.muted{color:var(--ink2)}
-.sec{margin-top:34px}
-.head h1{font-size:34px}
-.head p{margin:6px 0 0;color:var(--ink2);font-size:14px}
-/* hero */
-.hero{position:relative;overflow:hidden;border-radius:26px;border:1px solid var(--hair);
-  background:radial-gradient(120% 130% at 88% 0%,var(--tint) 0%,#f6f3f1 44%,#fff 100%);
-  display:grid;grid-template-columns:1fr;gap:10px;padding:24px 20px 10px;margin-top:22px}
-.hero-glow{position:absolute;inset:-40%;background:conic-gradient(from 0deg,rgba(115,168,154,.4),rgba(115,168,154,0) 32%,rgba(115,168,154,.28) 58%,rgba(115,168,154,0) 82%,rgba(115,168,154,.4));
-  filter:blur(48px);animation:spin 24s linear infinite;z-index:0}
-.hero-text{position:relative;z-index:2}
-.eyebrow{display:inline-block;font-size:12px;letter-spacing:.08em;color:var(--deep);background:rgba(255,255,255,.72);
-  border:1px solid rgba(115,168,154,.45);border-radius:999px;padding:4px 12px}
-.hero h2{font-size:40px;margin:12px 0 8px}
-.hero p{margin:0 0 18px;font-size:15px;color:var(--ink2);max-width:42ch}
-.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:12px;
-  background:var(--ink);color:#fff;text-decoration:none;font-size:15px;font-weight:700;border:0;cursor:pointer;
-  transition:transform .25s ease,box-shadow .25s ease,background .25s ease}
-.btn:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(37,31,33,.22)}
-.btn.ghost{background:rgba(255,255,255,.7);color:var(--ink);border:1px solid var(--hair);font-weight:400}
-.btn.small{min-height:40px;padding:0 16px;font-size:14px}
-.stage{position:relative;z-index:1;height:250px;display:grid;place-items:center;perspective:950px}
-.tilt{transform:rotateY(var(--ry,0deg)) rotateX(var(--rx,0deg));transform-style:preserve-3d;transition:transform .4s ease;display:grid;place-items:center}
-.stack{position:relative;width:158px;height:200px;transform-style:preserve-3d;transform:rotateX(56deg) rotateY(-11deg) rotateZ(-26deg);animation:float 9s ease-in-out infinite}
-.sheet{position:absolute;inset:0;border-radius:22px;background:#fff;border:1px solid rgba(115,168,154,.42);
-  box-shadow:0 22px 44px rgba(37,31,33,.14),inset 0 0 0 1px rgba(255,255,255,.7)}
-.sheet.s3{transform:translateZ(2px);opacity:.72}
-.sheet.s2{transform:translateZ(30px);opacity:.9}
-.sheet.s1{transform:translateZ(62px);overflow:hidden}
-.sheet.s1::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(115deg,transparent 34%,rgba(255,255,255,.95) 50%,transparent 66%);
-  background-size:260% 260%;animation:shine 5.2s ease-in-out infinite}
-.face{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px}
-.badge{font-size:10px;letter-spacing:.16em;color:var(--deep);background:var(--tint);border-radius:999px;padding:3px 9px}
-.face b{font-size:22px}
-.face i{font-size:12px;color:var(--ink2);font-style:normal}
-.orb{position:absolute;border-radius:50%;background:radial-gradient(circle at 32% 30%,#fff,#a8ccc1 62%,#6f9e92 100%);box-shadow:0 10px 24px rgba(47,93,81,.28);opacity:.85}
-.orb.o1{width:20px;height:20px;top:26px;right:12%;animation:drift 9s ease-in-out infinite}
-.orb.o2{width:13px;height:13px;bottom:46px;left:14%;animation:drift 11s ease-in-out infinite reverse}
-.orb.o3{width:8px;height:8px;top:74px;left:22%;animation:drift 7s ease-in-out infinite 1.2s}
-.floor{position:absolute;bottom:26px;width:200px;height:24px;border-radius:50%;
-  background:radial-gradient(closest-side,rgba(37,31,33,.2),rgba(37,31,33,0));filter:blur(7px);animation:pulse 9s ease-in-out infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-@keyframes float{0%,100%{transform:rotateX(56deg) rotateY(-11deg) rotateZ(-26deg)}50%{transform:rotateX(47deg) rotateY(11deg) rotateZ(-34deg) translateZ(20px)}}
-@keyframes shine{0%{background-position:130% 0}55%,100%{background-position:-60% 0}}
-@keyframes drift{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(6px,-14px,24px)}}
-@keyframes pulse{0%,100%{transform:scale(1);opacity:.75}50%{transform:scale(1.18);opacity:.45}}
-</style>
+h1,h2,h3{margin:0;line-height:1.15;font-weight:900;letter-spacing:-.01em}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+:focus-visible{outline:2px solid var(--brick);outline-offset:3px;border-radius:2px}
+.skip{position:absolute;right:-9999px;top:8px;background:var(--ink);color:var(--paper);padding:10px 16px;border-radius:4px;z-index:9}
+.skip:focus{right:12px}
 
-<style>
-/* stats */
-.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:24px}
-.stat{position:relative;padding:16px 14px 14px;border-radius:18px;border:1px solid var(--hair);
-  background:linear-gradient(160deg,#fff,#faf8f7);box-shadow:0 12px 26px rgba(37,31,33,.07);
-  transition:transform .35s ease,box-shadow .35s ease}
-.stat:hover{transform:translateY(-4px) rotateX(4deg);box-shadow:0 20px 38px rgba(37,31,33,.12)}
-.stat::after{content:"";position:absolute;left:14px;right:14px;top:0;height:3px;border-radius:0 0 3px 3px;
-  background:linear-gradient(90deg,rgba(115,168,154,.9),rgba(115,168,154,.15))}
-.stat .num{display:flex;align-items:baseline;gap:6px}
-.stat .num b{font-size:26px}
-.stat .num span{font-size:12px;color:var(--deep)}
-.stat .lbl{font-size:12px;color:var(--ink2)}
-/* infographic */
-.info{display:grid;grid-template-columns:1fr;gap:20px;align-items:center}
-.donut{width:190px;height:190px;border-radius:50%;margin:0 auto;
-  background:conic-gradient(from -90deg,var(--teal) 0 71%,var(--deep) 71% 92%,#cfe3dd 92% 100%);
-  display:grid;place-items:center;box-shadow:0 18px 40px rgba(47,93,81,.18)}
-.donut div{width:118px;height:118px;border-radius:50%;background:#fff;display:flex;flex-direction:column;
-  align-items:center;justify-content:center;box-shadow:inset 0 0 0 1px var(--hair)}
-.donut b{font-size:30px}
-.donut span{font-size:11px;color:var(--ink2)}
-.legend{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.legend li{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;
-  padding:10px 12px;border-radius:14px;background:#fbfaf9;border:1px solid var(--hair);font-size:13px}
-.dot{width:10px;height:10px;border-radius:50%;background:var(--teal)}
-.legend .t2 .dot{background:var(--deep)}
-.legend .t3 .dot{background:#cfe3dd}
-.legend .val{font-weight:700;white-space:nowrap}
-.bars{display:grid;gap:10px;margin-top:16px}
-.barrow{display:grid;grid-template-columns:70px 1fr auto;gap:10px;align-items:center;font-size:12px;color:var(--ink2)}
-.track{height:12px;border-radius:999px;background:#f1efee;overflow:hidden}
-.track i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--deep),var(--teal))}
-.cap{font-size:12px;color:var(--ink2);margin-top:10px}
-/* file card */
-.filecard{padding:18px;border-radius:22px;border:1px solid var(--hair);background:linear-gradient(180deg,#fff,#fbfaf9);
-  box-shadow:var(--shadow);transition:transform .35s ease,box-shadow .35s ease}
-.filecard:hover{transform:translateY(-3px) rotateX(2deg);box-shadow:0 22px 44px rgba(37,31,33,.12)}
-.filetop{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center}
-.icon{width:58px;height:58px;border-radius:17px;display:grid;place-items:center;
-  background:linear-gradient(145deg,#eaf3f0,#d3e6e0);box-shadow:inset 0 0 0 1px rgba(115,168,154,.45)}
-.icon span{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--deep)}
-.fname{font-size:18px;font-weight:700}
-.fmeta{font-size:13px;color:var(--ink2)}
-.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-.note{font-size:12px;color:var(--ink2);margin:12px 0 0}
-/* timeline */
-.tl{list-style:none;margin:0;padding:0;position:relative}
-.tl::before{content:"";position:absolute;right:5px;top:10px;bottom:10px;width:2px;
-  background:linear-gradient(180deg,rgba(115,168,154,.7),rgba(115,168,154,.1))}
-.tl li{position:relative;padding:0 26px 18px 0}
-.tl .tdot{position:absolute;right:0;top:12px;width:12px;height:12px;border-radius:50%;background:#fff;
-  border:2px solid var(--teal);box-shadow:0 0 0 4px rgba(115,168,154,.14)}
-.tl .tbody{display:flex;flex-direction:column;gap:3px;padding:12px 14px;border-radius:16px;background:#fbfaf9;border:1px solid var(--hair)}
-.tl .thead{display:flex;align-items:baseline;gap:8px}
-.tl .tag{font-size:15px;font-weight:700;color:var(--deep)}
-.tl .date{font-size:12px;color:var(--ink2)}
-.tl .tt{font-size:14px;font-weight:700}
-.tl .tx{font-size:13px;color:var(--ink2)}
-/* steps + faq */
-.steps{margin:0;padding:0 20px 0 0;color:var(--ink)}
-.steps li{margin-bottom:12px;font-size:14px}
-.callout{margin-top:14px;padding:14px 16px;border-radius:14px;background:#f7f4f2;border:1px solid var(--hair);font-size:13px;color:var(--ink2)}
-.callout b{display:block;color:var(--ink);margin-bottom:4px}
-.faq{display:grid;gap:10px}
-.faq details{border:1px solid var(--hair);border-radius:16px;background:#fff;padding:0 14px}
-.faq summary{cursor:pointer;list-style:none;min-height:48px;display:flex;align-items:center;font-size:14px;font-weight:700}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";margin-right:auto;font-size:18px;color:var(--deep);transition:transform .25s ease}
-.faq details[open] summary::after{transform:rotate(45deg)}
-.faq p{margin:0 0 14px;font-size:13px;color:var(--ink2)}
-footer{margin-top:30px;font-size:12px;color:var(--ink2);text-align:center}
-@media(min-width:640px){.stats{grid-template-columns:repeat(4,1fr)}}
-@media(min-width:900px){
-  .hero{grid-template-columns:1.05fr .95fr;padding:36px 36px 24px;gap:18px}
-  .hero h2{font-size:52px}
-  .stage{height:360px}
-  .stack{width:220px;height:275px}
-  .face b{font-size:28px}
-  .info{grid-template-columns:240px 1fr;gap:32px}
-  .donut{width:220px;height:220px}.donut div{width:138px;height:138px}
+.sheet{max-width:1080px;margin:0 auto;padding:0 18px 56px}
+@media(min-width:760px){.sheet{padding:0 32px 72px}}
+
+/* ---------- masthead ---------- */
+.mast{padding-top:26px}
+.mast-top{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;justify-content:space-between;
+  font-size:11.5px;letter-spacing:.06em;color:var(--ink3);border-bottom:1px solid var(--rule);padding-bottom:10px}
+.mast-top b{color:var(--brick);font-weight:700;letter-spacing:.08em}
+.mast-title{font-size:clamp(46px,13.5vw,104px);line-height:1;margin:16px 0 0;padding-bottom:.36em;font-weight:900;letter-spacing:-.035em}
+.mast-dek{max-width:46ch;margin-top:8px;color:var(--ink2);font-size:15.5px;line-height:1.75}
+.mast-bottom{display:flex;flex-wrap:wrap;gap:4px 18px;justify-content:space-between;
+  font-size:11.5px;color:var(--ink3);letter-spacing:.05em;margin-top:16px;padding-top:9px;border-top:1px solid var(--rule)}
+.dbl{border-top:3px double var(--ink);margin-top:2px}
+
+/* ---------- lead ---------- */
+.lead{margin-top:30px;display:grid;gap:26px;grid-template-columns:1fr}
+@media(min-width:820px){
+  .lead{grid-template-columns:minmax(0,1.55fr) minmax(240px,.85fr);gap:40px;align-items:start;margin-top:38px}
 }
-@media(max-width:600px){.hero h2{font-size:32px}.stage{height:220px}.barrow{grid-template-columns:62px 1fr auto}}
-@media(prefers-reduced-motion:reduce){.hero-glow,.stack,.sheet.s1::after,.orb,.floor{animation:none}}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;letter-spacing:.14em;color:var(--brick);font-weight:700;text-transform:uppercase}
+.kicker::before{content:"";width:26px;height:2px;background:var(--brick);display:block}
+.lead-title{font-size:clamp(36px,10.5vw,68px);margin:10px 0 0;padding-bottom:.1em;line-height:1.05;letter-spacing:-.03em}
+.lead-title .ver{color:var(--brick);font-weight:900}
+.lead-dek{margin-top:14px;font-size:16.5px;line-height:1.85;color:var(--ink2);max-width:40ch}
+.lead-cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 22px;border-radius:2px;
+  background:var(--ink);color:var(--paper);text-decoration:none;font-size:15.5px;font-weight:700;
+  border:1px solid var(--ink);transition:background .18s ease,color .18s ease}
+.btn:hover{background:var(--brick);border-color:var(--brick);color:#fff}
+.btn .btn-meta{font-size:11.5px;font-weight:400;opacity:.72;letter-spacing:.04em}
+.link{font-size:13.5px;color:var(--ink2);text-decoration:none;border-bottom:1px solid var(--rule);padding-bottom:2px}
+.link:hover{color:var(--brick);border-color:var(--brick)}
+
+/* cover figure */
+.fig{position:relative;border:1px solid var(--rule);background:var(--card);padding:18px;min-height:280px;
+  display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.fig::before{content:"";position:absolute;inset:0;
+  background:repeating-linear-gradient(180deg,transparent 0 27px,var(--rule2) 27px 28px);opacity:.65}
+.fig>*{position:relative}
+.fig-top{display:flex;justify-content:space-between;align-items:center;font-size:10.5px;letter-spacing:.16em;color:var(--ink3)}
+.fig-tag{border:1px solid var(--ink);padding:3px 8px;color:var(--ink);font-weight:700}
+.fig-mid{text-align:center;padding:14px 0}
+.fig-mid .big{font-size:clamp(40px,13vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1;color:var(--ink)}
+.fig-mid .small{display:block;margin-top:6px;font-size:13px;color:var(--ink2);letter-spacing:.08em}
+.fig-bot{border-top:1px solid var(--rule);padding-top:10px;font-size:11.5px;color:var(--ink3);display:flex;justify-content:space-between;gap:8px}
+
+/* figures strip */
+.figures{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin-top:30px;border-top:1px solid var(--ink)}
+@media(min-width:700px){.figures{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.figures div{padding:14px 14px 14px 0;border-bottom:1px solid var(--rule2)}
+@media(min-width:700px){.figures div{border-bottom:0;border-left:1px solid var(--rule2)}
+  .figures div:last-child{border-left:0}}
+@media(min-width:700px){.figures div+div{padding-right:16px}}
+.figures b{display:block;font-size:23px;font-weight:900;letter-spacing:-.02em;line-height:1.2}
+.figures span{display:block;font-size:11.5px;color:var(--ink3);margin-top:2px;letter-spacing:.03em}
+
+/* ---------- sections ---------- */
+.sec{margin-top:44px}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-bottom:2px solid var(--ink);padding-bottom:8px}
+.sec-head h2{font-size:clamp(21px,5.2vw,27px)}
+.sec-head .count{font-size:11.5px;color:var(--ink3);letter-spacing:.06em;white-space:nowrap}
+.sec-note{margin-top:10px;font-size:12.5px;color:var(--ink3)}
+
+/* index list */
+.index{margin-top:4px}
+.row{display:grid;grid-template-columns:1fr;gap:0;padding:18px 0;border-bottom:1px solid var(--rule);align-items:center}
+@media(min-width:700px){.row{grid-template-columns:minmax(0,1fr) 118px;gap:24px}}
+.row-name{font-size:19px;font-weight:900;letter-spacing:-.01em}
+.row-desc{margin-top:3px;font-size:13px;color:var(--ink2);line-height:1.6}
+.row-meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px}
+@media(min-width:700px){.row-meta{margin-top:0;justify-content:flex-start}}
+.chip{font-size:11px;letter-spacing:.05em;color:var(--ink2);border:1px solid var(--rule);padding:2px 8px;border-radius:999px;background:var(--card)}
+.chip.b{color:var(--brick);border-color:var(--brick-soft);background:var(--brick-soft)}
+.dl{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border:1px solid var(--ink);
+  text-decoration:none;font-size:14px;font-weight:700;border-radius:2px;white-space:nowrap;transition:background .18s,color .18s}
+.dl:hover{background:var(--ink);color:var(--paper)}
+@media(max-width:699px){.row .dl{grid-column:1 / -1;width:100%;margin-top:10px}}
+.fineprint{margin-top:12px;font-size:12px;color:var(--ink3);letter-spacing:.02em}
+.fineprint span{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.02em}
+
+/* inside the app */
+.inside{display:grid;gap:24px;margin-top:22px;grid-template-columns:1fr}
+@media(min-width:780px){.inside{grid-template-columns:230px minmax(0,1fr);gap:38px;align-items:center}}
+.donut{width:190px;height:190px;border-radius:50%;margin:0 auto;display:grid;place-items:center;
+  background:conic-gradient(from -90deg,var(--brick) 0 71%,#c98a7f 71% 92%,var(--rule2) 92% 100%)}
+.donut>div{width:120px;height:120px;border-radius:50%;background:var(--card);display:flex;flex-direction:column;
+  align-items:center;justify-content:center;border:1px solid var(--rule2)}
+.donut b{font-size:27px;font-weight:900;letter-spacing:-.02em}
+.donut span{font-size:10.5px;color:var(--ink3);letter-spacing:.04em}
+.legend li{display:grid;grid-template-columns:12px minmax(0,1fr) auto;gap:10px;align-items:baseline;
+  padding:11px 0;border-bottom:1px solid var(--rule2);font-size:13.5px}
+.legend li:last-child{border-bottom:0}
+.legend .dot{width:9px;height:9px;border-radius:50%;background:var(--brick);transform:translateY(-1px)}
+.legend .t2 .dot{background:#c98a7f}
+.legend .t3 .dot{background:var(--rule)}
+.legend .val{font-weight:700;white-space:nowrap;font-size:12.5px}
+.bars{display:grid;gap:9px;margin-top:18px}
+.barrow{display:grid;grid-template-columns:64px minmax(0,1fr) 58px;gap:10px;align-items:center;font-size:11.5px;color:var(--ink2)}
+.track{height:10px;background:var(--rule2);overflow:hidden}
+.track i{display:block;height:100%;background:var(--ink)}
+.track i.b{background:var(--brick)}
+.cap{font-size:12.5px;color:var(--ink2);margin-top:14px;line-height:1.7}
+
+/* versions */
+.versions{margin-top:6px}
+.versions li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;padding:18px 0;border-bottom:1px solid var(--rule)}
+.versions li:last-child{border-bottom:0}
+.vnum{font-size:15px;font-weight:900;color:var(--brick);letter-spacing:-.01em;padding-top:2px}
+.vhead{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline}
+.vhead b{font-size:16px}
+.vdate{font-size:11.5px;color:var(--ink3);letter-spacing:.04em}
+.vtext{margin-top:5px;font-size:13.5px;color:var(--ink2);line-height:1.7;max-width:66ch}
+
+/* install */
+.steps{counter-reset:s;margin-top:6px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:30px minmax(0,1fr);gap:12px;padding:13px 0;border-bottom:1px solid var(--rule2);font-size:14px;line-height:1.7}
+@media(min-width:900px){.steps li{grid-template-columns:30px minmax(0,68ch)}.versions li{grid-template-columns:52px minmax(0,68ch)}}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:26px;height:26px;border-radius:50%;
+  border:1px solid var(--ink);font-size:12px;font-weight:700}
+.callout{margin-top:18px;border-right:3px solid var(--brick);background:var(--brick-soft);padding:14px 16px;font-size:13.5px;line-height:1.75;color:var(--ink)}
+.callout b{display:block;font-size:12px;letter-spacing:.1em;color:var(--brick);margin-bottom:4px}
+
+/* faq */
+.faq{margin-top:6px}
+.faq details{border-bottom:1px solid var(--rule)}
+.faq summary{cursor:pointer;list-style:none;padding:15px 0;font-size:15px;font-weight:700;display:flex;justify-content:space-between;gap:14px;align-items:center;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-weight:400;color:var(--brick);font-size:19px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{padding:0 0 16px;font-size:13.5px;color:var(--ink2);line-height:1.8;max-width:62ch}
+
+/* footer */
+.foot{margin-top:48px;border-top:3px double var(--ink);padding-top:14px;display:flex;flex-wrap:wrap;gap:6px 18px;
+  justify-content:space-between;font-size:11.5px;color:var(--ink3);letter-spacing:.04em}
+.foot b{color:var(--ink);font-weight:700}
 </style>
 </head>
 <body>
-<div class="wrap">
-<div class="card">
-<header class="head">
-  <h1>ملفاتي</h1>
-  <p>تحميل مباشر، من غير تسجيل. صفحة ملفاتك على الويب.</p>
-</header>
+<a class="skip" href="#files">تخطَّ إلى الملفات</a>
 
-<section class="hero" id="top">
-  <div class="hero-glow" aria-hidden="true"></div>
-  <div class="hero-text">
-    <span class="eyebrow">متاح للتحميل</span>
-    <h2>أذكاري 7.0.1</h2>
-    <p>تطبيق الأذكار والسبحة ومواقيت الصلاة والأذان. نزّله من هنا في خطوتين، وبيتثبت جنب نسختك القديمة.</p>
-    <div class="cta">
-      <a class="btn" href="Adhkari-7.0.1.apk" download>تحميل أذكاري 7.0.1</a>
-      <a class="btn ghost" href="#files">شوف الملفات</a>
+<div class="sheet">
+  <header class="mast">
+    <div class="mast-top">
+      <span><b>ملفاتي</b></span>
+      <span>أرشيف التطبيقات والملفات</span>
+      <span>تحميل مباشر · من غير حساب</span>
     </div>
-  </div>
-  <div class="stage" aria-hidden="true">
-    <div class="tilt" id="tilt">
-      <div class="stack">
-        <div class="sheet s3"></div>
-        <div class="sheet s2"></div>
-        <div class="sheet s1"><div class="face"><span class="badge">APK</span><b>أذكاري</b><i>7.0.1</i></div></div>
-      </div>
+    <h1 class="mast-title">ملفاتي</h1>
+    <p class="mast-dek">كل اللي بعمله وأنشره في مكان واحد. نزّل الملف اللي محتاجه على طول، من غير تسجيل ولا انتظار.</p>
+    <div class="dbl"></div>
+    <div class="mast-bottom">
+      <span>آخر تحديث للملفات: 10 ديسمبر 2026</span>
+      <span>ملف واحد متاح</span>
     </div>
-    <span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span><span class="floor"></span>
-  </div>
-</section>
+  </header>
 
-<div class="stats">
-  <div class="stat"><div class="num"><b>6.4</b><span>ميجا</span></div><div class="lbl">حجم الملف</div></div>
-  <div class="stat"><div class="num"><b>839</b><span>ملف</span></div><div class="lbl">جوه الحزمة</div></div>
-  <div class="stat"><div class="num"><b>8</b><span>أندرويد</span></div><div class="lbl">وأحدث</div></div>
-  <div class="stat"><div class="num"><b>7.0.1</b><span>إصدار</span></div><div class="lbl">آخر تحديث</div></div>
-</div>
-
-<section class="sec">
-  <h2>جوه التطبيق</h2>
-  <div class="info">
-    <div class="donut"><div><b>11.8</b><span>ميجا قبل الضغط</span></div></div>
-    <ul class="legend">
-      <li><span class="dot"></span><span>كود التطبيق (classes.dex)</span><span class="val">71% · 8.0 ميجا</span></li>
-      <li class="t2"><span class="dot"></span><span>صور وأصوات (منها صوت الأذان 1.9 ميجا)</span><span class="val">21% · 2.3 ميجا</span></li>
-      <li class="t3"><span class="dot"></span><span>موارد الواجهة (resources.arsc)</span><span class="val">8% · 0.9 ميجا</span></li>
-    </ul>
-  </div>
-  <div class="bars" aria-hidden="true">
-    <div class="barrow"><span>قبل الضغط</span><span class="track"><i style="width:100%"></i></span><span class="val">11.8 ميجا</span></div>
-    <div class="barrow"><span>بعد الضغط</span><span class="track"><i style="width:54%"></i></span><span class="val">6.3 ميجا</span></div>
-  </div>
-  <p class="cap">أرقام من ملف 7.0.1 نفسه: 839 ملف جواه، 165 صورة، وصوت الأذان 1.9 ميجا، ومفيش أي مكتبات أصلية.</p>
-</section>
-
-<section class="sec" id="files">
-  <h2>الملفات المتاحة</h2>
-  <div class="filecard">
-    <div class="filetop">
-      <div class="icon"><span>APK</span></div>
+  <main>
+    <section class="lead" aria-labelledby="lead-title">
       <div>
-        <div class="fname">أذكاري 7.0.1</div>
-        <div class="fmeta">أندرويد · 6.4 ميجا · تحميل مباشر</div>
+        <p class="kicker">التطبيق المميز · أندرويد</p>
+        <h2 class="lead-title" id="lead-title">أذكاري <span class="ver">7.0.1</span></h2>
+        <p class="lead-dek">تطبيق الأذكار والسبحة ومواقيت الصلاة والأذان. نزّله من هنا في خطوتين، وبيتثبت جنب نسختك القديمة.</p>
+        <div class="lead-cta">
+          <a class="btn" href="Adhkari-7.0.1.apk" download>تحميل أذكاري 7.0.1 <span class="btn-meta">APK · 6.4 ميجا</span></a>
+          <a class="link" href="#files">شوف كل الملفات</a>
+        </div>
       </div>
-    </div>
-    <div class="actions">
-      <a class="btn small" href="Adhkari-7.0.1.apk" download>تحميل</a>
-      <button class="btn small ghost" id="copyBtn" type="button">انسخ اللينك</button>
-    </div>
-    <p class="note">بصمة الملف: <span dir="ltr">8ff103f8…c73016</span></p>
-  </div>
-</section>
+      <div class="fig" aria-hidden="true">
+        <div class="fig-top"><span>APK</span><span class="fig-tag">إصدار</span></div>
+        <div class="fig-mid">
+          <span class="big">7.0.1</span>
+          <span class="small">أذكاري · أندرويد</span>
+        </div>
+        <div class="fig-bot"><span>6.4 ميجا</span><span>10 ديسمبر 2026</span></div>
+      </div>
+    </section>
 
-<section class="sec">
-  <h2>النسخ</h2>
-  <ol class="tl">
-    <li><span class="tdot"></span><div class="tbody"><div class="thead"><span class="tag">6.9</span><span class="date">28 نوفمبر</span></div><div class="tt">النسخة القديمة</div><div class="tx">اللي على موبايلك. اسمها الحزمي مختلف، وبتفضل زي ما هي.</div></div></li>
-    <li><span class="tdot"></span><div class="tbody"><div class="thead"><span class="tag">7.0</span><span class="date">10 ديسمبر</span></div><div class="tt">بناء جديد</div><div class="tx">اتعمل من الصفر. مفيش استيراد لبيانات 6.9، فالملفين بيتثبتوا جنب بعض.</div></div></li>
-    <li><span class="tdot"></span><div class="tbody"><div class="thead"><span class="tag">7.0.1</span><span class="date">10 ديسمبر</span></div><div class="tt">إصلاح الأذان</div><div class="tx">لو النظام رفض تشغيل خدمة الأذان في الخلفية، بتتوقف بهدوء وترجع لإشعار الصلاة.</div></div></li>
-  </ol>
-</section>
+    <dl class="figures">
+      <div><b>6.4 ميجا</b><span>حجم الملف</span></div>
+      <div><b>839</b><span>ملف جوه الحزمة</span></div>
+      <div><b>أندرويد 8+</b><span>أقل إصدار مدعوم</span></div>
+      <div><b>10 ديسمبر</b><span>آخر تحديث</span></div>
+    </dl>
 
-<section class="sec">
-  <h2>التثبيت</h2>
-  <ol class="steps">
-    <li>اضغط تحميل واستنى الملف ينزل على الموبايل.</li>
-    <li>افتح الملف من الإشعار، ولو ظهر تحذير اختار السماح من هذا المصدر.</li>
-    <li>اضغط تثبيت، وبعدها افتح التطبيق.</li>
-  </ol>
-  <div class="callout"><b>قبل التثبيت</b>الملف بيتثبت جنب أي نسخة قديمة. لو ظهرت رسالة إن التطبيق مش متثبت، امسح النسخة القديمة الأول.</div>
-</section>
+    <section class="sec" id="files" aria-labelledby="files-title">
+      <div class="sec-head">
+        <h2 id="files-title">فهرس الملفات</h2>
+        <span class="count">ملف واحد</span>
+      </div>
+      <ul class="index">
+        <li class="row">
+          <div>
+            <div class="row-name">أذكاري 7.0.1</div>
+            <p class="row-desc">أذكار وسبحة ومواقيت صلاة وأذان. بيتثبت جنب النسخة القديمة.</p>
+            <div class="row-meta">
+              <span class="chip b">APK</span>
+              <span class="chip">أندرويد</span>
+              <span class="chip">6.4 ميجا</span>
+              <span class="chip">الإصدار 7.0.1</span>
+            </div>
+          </div>
+          <a class="dl" href="Adhkari-7.0.1.apk" download>تحميل</a>
+        </li>
+      </ul>
+      <p class="fineprint">بصمة الملف: <span dir="ltr">8ff103f8…c73016</span></p>
+      <p class="sec-note">التحميل مباشر من الموقع نفسه، ومفيش أي صفحة وسيطة أو اختصار روابط.</p>
+    </section>
 
-<section class="sec">
-  <h2>أسئلة شائعة</h2>
-  <div class="faq">
-    <details><summary>هل بيتثبت جنب النسخة القديمة؟</summary><p>أيوه. أسماء الحزم مختلفة، فالتطبيقين بيتثبتوا جنب بعض على نفس الموبايل، ومش لازم تمسح القديم.</p></details>
-    <details><summary>بياناتي القديمة هتنتقل؟</summary><p>لأ. الإصدار الجديد بناء من الصفر، ومفيش فيه استيراد من النسخة القديمة. لو عندك حاجة مهمة فيها، سيبها متثبتة.</p></details>
-    <details><summary>الأذان مش بيشتغل؟</summary><p>اتأكد إن إشعارات التطبيق مسموحة وإن التطبيق مش متقيّد في توفير البطارية. ده اللي بيوقف الأذان في الخلفية على أندرويد.</p></details>
-  </div>
-</section>
+    <section class="sec" aria-labelledby="inside-title">
+      <div class="sec-head">
+        <h2 id="inside-title">جوه التطبيق</h2>
+        <span class="count">أرقام من ملف 7.0.1</span>
+      </div>
+      <div class="inside">
+        <div class="donut" role="img" aria-label="توزيع حجم التطبيق قبل الضغط: 11.8 ميجا">
+          <div><b>11.8</b><span>ميجا قبل الضغط</span></div>
+        </div>
+        <div>
+          <ul class="legend">
+            <li><span class="dot"></span><span>كود التطبيق (classes.dex)</span><span class="val">71% · 8.0 ميجا</span></li>
+            <li class="t2"><span class="dot"></span><span>صور وأصوات، منها صوت الأذان 1.9 ميجا</span><span class="val">21% · 2.3 ميجا</span></li>
+            <li class="t3"><span class="dot"></span><span>موارد الواجهة (resources.arsc)</span><span class="val">8% · 0.9 ميجا</span></li>
+          </ul>
+          <div class="bars" aria-hidden="true">
+            <div class="barrow"><span>قبل الضغط</span><span class="track"><i style="width:100%"></i></span><span>11.8 ميجا</span></div>
+            <div class="barrow"><span>بعد الضغط</span><span class="track"><i class="b" style="width:54%"></i></span><span>6.3 ميجا</span></div>
+          </div>
+          <p class="cap">أرقام من ملف 7.0.1 نفسه: 839 ملف جواه، 165 صورة، وصوت الأذان 1.9 ميجا، ومفيش أي مكتبات أصلية.</p>
+        </div>
+      </div>
+    </section>
 
-<footer>الملفات محدّثة 10 ديسمبر 2026 · التحميل مباشر من الموقع</footer>
+    <section class="sec" aria-labelledby="versions-title">
+      <div class="sec-head">
+        <h2 id="versions-title">النسخ</h2>
+        <span class="count">3 إصدارات</span>
+      </div>
+      <ol class="versions">
+        <li>
+          <span class="vnum">6.9</span>
+          <div>
+            <div class="vhead"><b>النسخة القديمة</b><span class="vdate">28 نوفمبر</span></div>
+            <p class="vtext">اللي على موبايلك. اسمها الحزمي مختلف، وبتفضل زي ما هي.</p>
+          </div>
+        </li>
+        <li>
+          <span class="vnum">7.0</span>
+          <div>
+            <div class="vhead"><b>بناء جديد</b><span class="vdate">10 ديسمبر</span></div>
+            <p class="vtext">اتعمل من الصفر. مفيش استيراد لبيانات 6.9، فالملفين بيتثبتوا جنب بعض.</p>
+          </div>
+        </li>
+        <li>
+          <span class="vnum">7.0.1</span>
+          <div>
+            <div class="vhead"><b>إصلاح الأذان</b><span class="vdate">10 ديسمبر</span></div>
+            <p class="vtext">لو النظام رفض تشغيل خدمة الأذان في الخلفية، بتتوقف بهدوء وترجع لإشعار الصلاة.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="sec" aria-labelledby="install-title">
+      <div class="sec-head">
+        <h2 id="install-title">التثبيت</h2>
+        <span class="count">3 خطوات</span>
+      </div>
+      <ol class="steps">
+        <li>اضغط تحميل واستنى الملف ينزل على الموبايل.</li>
+        <li>افتح الملف من الإشعار، ولو ظهر تحذير اختار السماح من هذا المصدر.</li>
+        <li>اضغط تثبيت، وبعدها افتح التطبيق.</li>
+      </ol>
+      <div class="callout"><b>قبل التثبيت</b>الملف بيتثبت جنب أي نسخة قديمة. لو ظهرت رسالة إن التطبيق مش متثبت، امسح النسخة القديمة الأول.</div>
+    </section>
+
+    <section class="sec" aria-labelledby="faq-title">
+      <div class="sec-head">
+        <h2 id="faq-title">أسئلة شائعة</h2>
+        <span class="count">3 أسئلة</span>
+      </div>
+      <div class="faq">
+        <details><summary>هل بيتثبت جنب النسخة القديمة؟</summary><p>أيوه. أسماء الحزم مختلفة، فالتطبيقين بيتثبتوا جنب بعض على نفس الموبايل، ومش لازم تمسح القديم.</p></details>
+        <details><summary>بياناتي القديمة هتنتقل؟</summary><p>لأ. الإصدار الجديد بناء من الصفر، ومفيش فيه استيراد من النسخة القديمة. لو عندك حاجة مهمة فيها، سيبها متثبتة.</p></details>
+        <details><summary>الأذان مش بيشتغل؟</summary><p>اتأكد إن إشعارات التطبيق مسموحة وإن التطبيق مش متقيّد في توفير البطارية. ده اللي بيوقف الأذان في الخلفية على أندرويد.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span><b>ملفاتي</b> — الملفات محدّثة 10 ديسمبر 2026</span>
+    <span>التحميل مباشر من الموقع</span>
+  </footer>
 </div>
-</div>
-<script>
-(function(){
-  var tilt=document.getElementById('tilt');
-  if(tilt){var hero=document.querySelector('.hero');
-    hero.addEventListener('mousemove',function(e){
-      var r=hero.getBoundingClientRect();
-      var x=((e.clientX-r.left)/r.width-.5)*12, y=((e.clientY-r.top)/r.height-.5)*-12;
-      tilt.style.setProperty('--ry',x+'deg');tilt.style.setProperty('--rx',y+'deg');});
-    hero.addEventListener('mouseleave',function(){tilt.style.setProperty('--ry','0deg');tilt.style.setProperty('--rx','0deg');});}
-  var b=document.getElementById('copyBtn');
-  if(b){b.addEventListener('click',function(){
-    var url=location.href.split('?')[0].split('#')[0];
-    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(function(){b.textContent='اتنسخ';setTimeout(function(){b.textContent='انسخ اللينك';},1800);},function(){b.textContent='مش قادر أنسخ';});}
-    else{b.textContent='مش قادر أنسخ';}});}
-})();
-</script>
 </body>
 </html>
